@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/adminDshbordFragment"
+        android:icon="@drawable/home_hrm_luside"
+        android:title="@string/nav_dashboard" />
+
+    <item
+        android:id="@+id/employeeDirectoryFragment"
+        android:icon="@drawable/user_hrm_luside"
+        android:title="@string/nav_employees" />
+
+    <item
+        android:id="@+id/attendanceAdminFragment"
+        android:icon="@drawable/calendar_hrm_luside"
+        android:title="@string/nav_attendance" />
+
+    <item
+        android:id="@+id/payRollAdminFragment"
+        android:icon="@drawable/wallet_hrms_luside"
+        android:title="@string/nav_payroll" />
+
+    <item
+        android:id="@+id/moreAdminFragment"
+        android:icon="@drawable/more_hrms_luside"
+        android:title="@string/nav_more" />
+
+</menu>

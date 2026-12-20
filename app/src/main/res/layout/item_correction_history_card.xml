@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_dashbord"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Top Row: Employee Name & Date (Exact same as front card) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvHistEmpName"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Priya Desai" />
+
+        <TextView
+            android:id="@+id/tvHistDateBadge"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="04 Dec"
+            android:textColor="@color/brand_primary" />
+    </LinearLayout>
+
+    <!-- Exception Type & Branch (4dp gap) -->
+    <TextView
+        android:id="@+id/tvHistMeta"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Missed Punch-Out • Surat HQ" />
+
+    <!-- Requested Time (4dp gap) -->
+    <TextView
+        android:id="@+id/tvHistTimeComparison"
+        style="@style/TextAppearance.HRMS.InfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Req: In 09:30 AM • Out 06:30 PM"
+        android:textColor="@color/text_primary" />
+
+    <!-- Full Reason (4dp gap) -->
+    <TextView
+        android:id="@+id/tvHistReason"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Reason: Client meeting ran late" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/border_default" />
+
+    <!-- Bottom Row 1: Action Buttons (When PENDING) -->
+    <LinearLayout
+        android:id="@+id/layoutHistActionRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvHistReject"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Reject"
+            android:textColor="@color/status_absent"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/border_default" />
+
+        <TextView
+            android:id="@+id/tvHistApprove"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Approve"
+            android:textColor="@color/status_present"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Bottom Row 2: Status on Left + Approver Info on Right (When Approved / Rejected / Locked) -->
+    <LinearLayout
+        android:id="@+id/layoutHistStatusFooter"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvHistBottomStatus"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Approved"
+            android:textColor="@color/status_present"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvHistAuditFooter"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="end"
+            android:maxLines="1"
+            android:text="by Company Owner • 04 Dec"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:context=".activity.HolidayCalendarActivity">
+
+    <!-- Clean Elevated Top Bar with Calendar Icon on Right -->
+    <LinearLayout
+        android:id="@+id/headerHolidays"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/bg_card"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBackHolidays"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:contentDescription="Back"
+            android:padding="6dp"
+            android:src="@drawable/arrow_back_hrms"
+            app:tint="@color/text_primary" />
+
+        <TextView
+            style="@style/TextAppearance.HRMS.Heading"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:includeFontPadding="false"
+            android:text="Holiday Calendar" />
+
+        <ImageView
+            android:id="@+id/btnOpenCalendarView"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Calendar View"
+            android:padding="7dp"
+            android:src="@drawable/calendar_hrm_luside"
+            app:tint="@color/brand_primary" />
+    </LinearLayout>
+
+    <!-- Combined Holidays & Weekly Offs List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHolidays"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@id/footerHolidays"
+        app:layout_constraintTop_toBottomOf="@id/headerHolidays" />
+
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/layoutEmptyHolidays"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/footerHolidays"
+        app:layout_constraintTop_toBottomOf="@id/headerHolidays">
+
+        <TextView
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Holidays Added Yet" />
+
+        <TextView
+            android:id="@+id/tvEmptyHolidaysSub"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="Tap '+ Add Holiday' below to add festival holidays or configure weekly off days." />
+    </LinearLayout>
+
+    <!-- Sticky Bottom Action Footer -->
+    <LinearLayout
+        android:id="@+id/footerHolidays"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_card"
+        android:elevation="8dp"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAddHoliday"
+            style="@style/PrimaryButtonStyle"
+            android:text="+ Add Holiday" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

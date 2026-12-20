@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Payroll Admin</string>
+
+    <string name="btn_continue">Continue</string>
+    <string name="login_welcome">Welcome </string>
+    <string name="login_back">Back!</string>
+    <string name="login_subtitle">Sign in with your registered mobile number to access attendance &amp; payroll.</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="hint_password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_login">Login</string>
+    <string name="error_invalid_mobile">Enter a valid 10-digit mobile number</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="btn_update_language">Update Language</string>
+
+
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_employees">Staff</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_payroll">Payroll</string>
+    <string name="nav_more">More</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

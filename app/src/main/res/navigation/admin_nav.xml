@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_nav"
+    app:startDestination="@id/adminDshbordFragment">
+
+    <fragment
+        android:id="@+id/adminDshbordFragment"
+        android:name="com.techquince.payrolladmin.fragment.AdminDashboardFragment"
+        android:label="fragment_admin_dshbord"
+        tools:layout="@layout/fragment_admin_dashboard" />
+    <fragment
+        android:id="@+id/employeeDirectoryFragment"
+        android:label="fragment_employee_directory"
+        android:name="com.techquince.payrolladmin.fragment.StaffAdminFragment"
+        tools:layout="@layout/fragment_staff_admin" />
+    <fragment
+        android:id="@+id/attendanceAdminFragment"
+        android:name="com.techquince.payrolladmin.fragment.AttendanceAdminFragment"
+        android:label="fragment_attendance_admin"
+        tools:layout="@layout/fragment_attendance_admin" />
+    <fragment
+        android:id="@+id/payRollAdminFragment"
+        android:name="com.techquince.payrolladmin.fragment.PayRollAdminFragment"
+        android:label="fragment_pay_roll_admin"
+        tools:layout="@layout/fragment_pay_roll_admin" />
+    <fragment
+        android:id="@+id/moreAdminFragment"
+        android:name="com.techquince.payrolladmin.fragment.MoreAdminFragment"
+        android:label="fragment_more_admin"
+        tools:layout="@layout/fragment_more_admin" />
+
+</navigation>

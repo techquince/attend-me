@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header + Branch Filter -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.HRMS.Heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Staff Directory" />
+
+                <TextView
+                    android:id="@+id/tvStaffCount"
+                    style="@style/TextAppearance.HRMS.Subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Manage your team" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardStaffBranchFilter"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_quick_action"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp">
+
+                <TextView
+                    android:id="@+id/tvStaffSelectedBranch"
+                    style="@style/TextAppearance.HRMS.CardTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All Branches" />
+
+                <ImageView
+                    android:id="@+id/ivStaffBranchDropdown"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="6dp"
+                    android:src="@drawable/hrms_up_luside"
+                    app:tint="@color/text_secondary" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Search Box using RoundedOutlinedBox -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/RoundedOutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Search by name, ID or mobile"
+            app:boxBackgroundColor="@color/white"
+            app:endIconMode="clear_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSearchStaff"
+                style="@style/TextAppearance.HRMS.CardTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Status Filter Row: All / Active / Inactive -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tabAllStaff"
+                style="@style/TextAppearance.HRMS.FormLabel"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_quick_action"
+                android:gravity="center"
+                android:text="All"
+                android:textColor="@color/brand_primary" />
+
+            <TextView
+                android:id="@+id/tabActiveStaff"
+                style="@style/TextAppearance.HRMS.FormLabel"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_dashbord"
+                android:gravity="center"
+                android:text="Active"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tabInactiveStaff"
+                style="@style/TextAppearance.HRMS.FormLabel"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_dashbord"
+                android:gravity="center"
+                android:text="Inactive"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+
+        <!-- Staff List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvStaffList"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="12dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="76dp" />
+
+
+        <!-- Clean Empty State Box (Centered Vertically) -->
+        <LinearLayout
+            android:id="@+id/layoutEmptyStaff"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="60dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvEmptyStaffTitle"
+                style="@style/TextAppearance.HRMS.CardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Your Team Directory is Empty" />
+
+            <TextView
+                android:id="@+id/tvEmptyStaffSubtitle"
+                style="@style/TextAppearance.HRMS.Subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:text="Onboard your employees to manage shifts, attendance, and payroll in one place." />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/btnAddStaff"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_quick_action"
+        android:clickable="true"
+        android:elevation="4dp"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="18dp">
+
+        <TextView
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Staff"
+            android:textColor="@color/brand_primary" />
+    </LinearLayout>
+
+</RelativeLayout>

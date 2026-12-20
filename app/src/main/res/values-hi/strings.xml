@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_continue">आगे बढ़ें</string>
+    <string name="login_welcome">वापसी पर </string>
+    <string name="login_back">स्वागत है!</string>
+    <string name="login_subtitle">उपस्थिति और पेरोल देखने के लिए अपने मोबाइल नंबर से लॉगिन करें।</string>
+    <string name="hint_mobile">मोबाइल नंबर</string>
+    <string name="hint_password">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="btn_login">लॉगिन करें</string>
+    <string name="error_invalid_mobile">10 अंकों का सही मोबाइल नंबर दर्ज करें</string>
+    <string name="error_invalid_password">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+    <string name="btn_update_language">भाषा अपडेट करें</string>
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">होम</string>
+    <string name="nav_employees">स्टाफ</string>
+    <string name="nav_attendance">हाजिरी</string>
+    <string name="nav_payroll">पेरोल</string>
+    <string name="nav_more">अन्य</string>
+</resources>

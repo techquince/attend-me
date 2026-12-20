@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:context=".activity.AnnouncementsActivity">
+
+    <!-- Top Header Bar -->
+    <LinearLayout
+        android:id="@+id/headerAnnouncements"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/bg_card"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBackAnnouncements"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:contentDescription="Back"
+            android:padding="6dp"
+            android:src="@drawable/arrow_back_hrms"
+            app:tint="@color/text_primary" />
+
+        <TextView
+            style="@style/TextAppearance.HRMS.Heading"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:includeFontPadding="false"
+            android:text="Announcements" />
+    </LinearLayout>
+
+    <!-- Announcements List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAnnouncements"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@id/footerAnnouncements"
+        app:layout_constraintTop_toBottomOf="@id/headerAnnouncements" />
+
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/layoutEmptyAnnouncements"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/footerAnnouncements"
+        app:layout_constraintTop_toBottomOf="@id/headerAnnouncements">
+
+        <TextView
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Announcements Yet" />
+
+        <TextView
+            android:id="@+id/tvEmptyAnnouncementsSub"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="Tap '+ Post Announcement' below to share circulars, updates, or urgent notices with staff." />
+    </LinearLayout>
+
+    <!-- Sticky Bottom Action Footer -->
+    <LinearLayout
+        android:id="@+id/footerAnnouncements"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_card"
+        android:elevation="8dp"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPostAnnouncement"
+            style="@style/PrimaryButtonStyle"
+            android:text="+ Post Announcement" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

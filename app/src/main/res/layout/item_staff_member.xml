@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_quick_action"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <!-- Row 1: Employee Name & Active/Inactive Status Facing Each Other -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvStaffName"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="Aarav Sharma" />
+
+        <TextView
+            android:id="@+id/tvStaffStatus"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Active"
+            android:textColor="@color/status_present" />
+    </LinearLayout>
+
+    <!-- Row 2: Designation & Department -->
+    <TextView
+        android:id="@+id/tvStaffRole"
+        style="@style/TextAppearance.HRMS.Subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="Senior Android Developer • IT" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="10dp"
+        android:background="@color/border_default" />
+
+    <!-- Row 3: Emp ID, Branch & Face Status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvEmpIdAndBranch"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="EMP-IU101  •  Surat HQ" />
+
+        <TextView
+            android:id="@+id/tvKycStatus"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:text="KYC: 0/2"
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            android:id="@+id/tvFaceStatus"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Face: Approved"
+            android:textColor="@color/brand_primary" />
+    </LinearLayout>
+
+</LinearLayout>

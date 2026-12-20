@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="btn_continue">पुढे जा</string>
+    <string name="login_welcome">पुन्हा </string>
+    <string name="login_back">स्वागत आहे!</string>
+    <string name="login_subtitle">उपस्थिती आणि पगाराची माहिती पाहण्यासाठी मोबाईल नंबरने लॉगिन करा.</string>
+    <string name="hint_mobile">मोबाईल नंबर</string>
+    <string name="hint_password">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड विसरलात?</string>
+    <string name="btn_login">लॉगिन करा</string>
+    <string name="error_invalid_mobile">योग्य 10-अंकी मोबाईल नंबर टाका</string>
+    <string name="error_invalid_password">पासवर्ड किमान 6 अक्षरांचा असावा</string>
+    <string name="btn_update_language">भाषा अपडेट करा</string>
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">होम</string>
+    <string name="nav_employees">स्टाफ</string>
+    <string name="nav_attendance">हजेरी</string>
+    <string name="nav_payroll">पेरोल</string>
+    <string name="nav_more">इतर</string>
+
+
+</resources>

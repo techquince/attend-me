@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_dashbord"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Top Row: Employee Name & Plain Date (No marginTop needed) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvReqEmpName"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Employee Name" />
+
+        <TextView
+            android:id="@+id/tvReqDateBadge"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="04 Dec"
+            android:textColor="@color/brand_primary" />
+    </LinearLayout>
+
+    <!-- Equal 4dp gap below top row -->
+    <TextView
+        android:id="@+id/tvReqSubInfo"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Missed Punch-Out • Surat HQ" />
+
+    <!-- Equal 4dp gap -->
+    <TextView
+        android:id="@+id/tvReqRequestedTime"
+        style="@style/TextAppearance.HRMS.InfoValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Req: In 09:30 AM • Out 06:30 PM"
+        android:textColor="@color/text_primary" />
+
+    <!-- Equal 4dp gap + Fixed 2-line height -->
+    <TextView
+        android:id="@+id/tvReqReason"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:lines="2"
+        android:maxLines="2"
+        android:text="Reason: Forgot to punch out at gate" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/border_default" />
+
+    <!-- Plain Text Action Row (Matching styles on Reject & Approve) -->
+    <LinearLayout
+        android:id="@+id/layoutReqActionButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvActionReject"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Reject"
+            android:textColor="@color/status_absent"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/border_default" />
+
+        <TextView
+            android:id="@+id/tvActionApprove"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Approve"
+            android:textColor="@color/status_present"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Plain Text Self-Approval Lock Notice -->
+    <TextView
+        android:id="@+id/tvReqSelfApprovalLock"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Awaiting Owner Approval"
+        android:textColor="#D97706"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+</LinearLayout>

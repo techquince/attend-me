@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_card"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        style="@style/TextAppearance.HRMS.SectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Set Holidays" />
+
+    <!-- Mode Switcher inside Add Sheet -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tabSingleHoliday"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action"
+            android:fontFamily="@font/inter_bold"
+            android:gravity="center"
+            android:text="Festival / Date"
+            android:textColor="@color/brand_primary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tabWeeklyOffRule"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dashbord"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:text="Weekly Off (Yearly)"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- SECTION 1: Festival / Single Date Holiday -->
+    <LinearLayout
+        android:id="@+id/layoutSingleHolidayForm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilHolidayTitle"
+            style="@style/Widget.HRMS.TextInputLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Holiday Name (e.g. Diwali, Uttarayan)">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etHolidayTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapWords"
+                android:textAppearance="@style/TextAppearance.HRMS.MenuTitle" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:id="@+id/cardPickHolidayDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_dashbord"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.HRMS.LabelSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Holiday Date" />
+
+                <TextView
+                    android:id="@+id/tvSelectedHolidayDate"
+                    style="@style/TextAppearance.HRMS.InfoValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Select Date" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:text="Change"
+                android:textColor="@color/brand_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- SECTION 2: Full Year Weekly Off Policy (Saturday + Sunday) -->
+    <LinearLayout
+        android:id="@+id/layoutWeeklyOffForm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All Sundays are fixed weekly offs for the entire year. Choose Saturday off rule:" />
+
+        <RadioGroup
+            android:id="@+id/rgSaturdayRule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <RadioButton
+                android:id="@+id/rbSatNone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:paddingVertical="8dp"
+                android:text="Only Sundays Off (No Saturday Off)"
+                android:textColor="@color/selector_radio_brand"
+                android:textSize="14sp"
+                app:buttonTint="@color/selector_radio_brand" />
+
+            <RadioButton
+                android:id="@+id/rbSatSecondFourth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:paddingVertical="8dp"
+                android:text="2nd &amp; 4th Saturday + All Sundays Off"
+                android:textColor="@color/selector_radio_brand"
+                android:textSize="14sp"
+                app:buttonTint="@color/selector_radio_brand" />
+
+            <RadioButton
+                android:id="@+id/rbSatAll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:paddingVertical="8dp"
+                android:text="All Saturdays &amp; Sundays Off"
+                android:textColor="@color/selector_radio_brand"
+                android:textSize="14sp"
+                app:buttonTint="@color/selector_radio_brand" />
+        </RadioGroup>
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSaveHoliday"
+        style="@style/PrimaryButtonStyle"
+        android:layout_marginTop="20dp"
+        android:text="Save Holiday" />
+
+</LinearLayout>

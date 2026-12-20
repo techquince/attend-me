@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootShiftItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="14dp">
+
+        <!-- Line 1: Shift Name + Timing + Vertical 3 Dots -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvShiftName"
+                style="@style/TextAppearance.HRMS.CardTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="General Shift"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvShiftTiming"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:fontFamily="@font/inter_bold"
+                android:text="09:30 AM – 06:30 PM"
+                android:textColor="@color/brand_primary"
+                android:textSize="13sp" />
+
+            <ImageView
+                android:id="@+id/ivShiftMore"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="More Options"
+                android:padding="5dp"
+                android:src="@drawable/three_dot_vertical"
+                app:tint="@color/text_secondary" />
+        </LinearLayout>
+
+        <!-- Line 2: Grace Period -->
+        <TextView
+            android:id="@+id/tvShiftGraceLine"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Grace Period: 15 mins" />
+
+        <!-- Line 3: Full Day & Half Day Hours -->
+        <TextView
+            android:id="@+id/tvShiftHoursLine"
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="Full Day: 8.0 hrs  •  Half Day: 4.5 hrs" />
+
+    </LinearLayout>
+
+    <!-- Bottom View Line -->
+    <View
+        android:id="@+id/dividerShift"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E8ECF2" />
+
+</LinearLayout>

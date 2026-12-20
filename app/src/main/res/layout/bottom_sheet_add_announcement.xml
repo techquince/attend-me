@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_card"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvSheetAnnHeading"
+        style="@style/TextAppearance.HRMS.SectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Post Announcement" />
+
+    <!-- Category Selector Pills -->
+    <TextView
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Category" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/pillCatGeneral"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action"
+            android:fontFamily="@font/inter_bold"
+            android:gravity="center"
+            android:text="General"
+            android:textColor="@color/brand_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/pillCatUrgent"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dashbord"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:text="Urgent"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/pillCatPolicy"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dashbord"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:text="Policy"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/pillCatEvent"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dashbord"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:text="Event"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Title Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilAnnTitle"
+        style="@style/Widget.HRMS.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:hint="Announcement Title">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etAnnTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:textAppearance="@style/TextAppearance.HRMS.MenuTitle" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Message Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilAnnMessage"
+        style="@style/Widget.HRMS.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Write notice details for staff...">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etAnnMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3"
+            android:textAppearance="@style/TextAppearance.HRMS.MenuTitle" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Target Audience / Branch -->
+    <LinearLayout
+        android:id="@+id/cardAnnTargetBranch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_dashbord"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/TextAppearance.HRMS.LabelSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Target Audience" />
+
+            <TextView
+                android:id="@+id/tvAnnTargetBranch"
+                style="@style/TextAppearance.HRMS.InfoValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="All Branches" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvChangeAnnBranch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_medium"
+            android:text="Change"
+            android:textColor="@color/brand_primary"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPublishAnnouncement"
+        style="@style/PrimaryButtonStyle"
+        android:layout_marginTop="18dp"
+        android:text="Publish Announcement" />
+
+</LinearLayout>

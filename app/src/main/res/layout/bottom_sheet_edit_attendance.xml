@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvSheetEmpTitle"
+        style="@style/TextAppearance.HRMS.Heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Attendance" />
+
+    <TextView
+        android:id="@+id/tvSheetEmpSub"
+        style="@style/TextAppearance.HRMS.LabelSmall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="EMP-101 • 04 Dec 2026" />
+
+    <!-- Status Selection Pills -->
+    <TextView
+        style="@style/TextAppearance.HRMS.FormLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Attendance Status" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvOptPresent"
+            style="@style/Widget.HRMS.FilterChip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Present" />
+
+        <TextView
+            android:id="@+id/tvOptHalfDay"
+            style="@style/Widget.HRMS.FilterChip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="3dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Half-Day" />
+
+        <TextView
+            android:id="@+id/tvOptAbsent"
+            style="@style/Widget.HRMS.FilterChip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Absent" />
+    </LinearLayout>
+
+    <!-- Punch In & Punch Out Time Pickers -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/boxPickPunchIn"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp">
+
+            <TextView
+                android:id="@+id/tvSheetPunchIn"
+                style="@style/TextAppearance.HRMS.CardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In: 09:30 AM" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/boxPickPunchOut"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_quick_action"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp">
+
+            <TextView
+                android:id="@+id/tvSheetPunchOut"
+                style="@style/TextAppearance.HRMS.CardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Out: 06:30 PM" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Mandatory Audit Reason -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/RoundedOutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:hint="Reason for Manual Change *">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSheetAuditReason"
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSaveManualAttendance"
+        style="@style/PrimaryButtonStyle"
+        android:layout_marginTop="16dp"
+        android:text="Save Attendance Update" />
+
+</LinearLayout>

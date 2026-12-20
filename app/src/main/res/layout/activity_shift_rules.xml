@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:context=".activity.ShiftRulesActivity">
+
+    <!-- Elevated Header -->
+    <LinearLayout
+        android:id="@+id/headerShiftRules"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/bg_card"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBackShiftRules"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:contentDescription="Back"
+            android:padding="6dp"
+            android:src="@drawable/arrow_back_hrms"
+            app:tint="@color/text_primary" />
+
+        <TextView
+            style="@style/TextAppearance.HRMS.Heading"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:includeFontPadding="false"
+            android:text="Shift Timings" />
+    </LinearLayout>
+
+    <!-- Grouped Shifts List -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollShiftsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@id/footerShiftRules"
+        app:layout_constraintTop_toBottomOf="@id/headerShiftRules">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvShifts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Empty Shift Placeholder -->
+    <LinearLayout
+        android:id="@+id/layoutEmptyShifts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/footerShiftRules"
+        app:layout_constraintTop_toBottomOf="@id/headerShiftRules">
+
+        <TextView
+            style="@style/TextAppearance.HRMS.CardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Shifts Configured" />
+
+        <TextView
+            style="@style/TextAppearance.HRMS.LabelSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="Tap '+ Add Shift' below to set office timing, grace period, and working hours." />
+    </LinearLayout>
+
+    <!-- Sticky Bottom Action Footer -->
+    <LinearLayout
+        android:id="@+id/footerShiftRules"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_card"
+        android:elevation="8dp"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAddShift"
+            style="@style/PrimaryButtonStyle"
+            android:text="+ Add Shift" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
