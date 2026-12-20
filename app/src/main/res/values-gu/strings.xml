@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_continue">આગળ વધો</string>
+    <string name="login_welcome">ફરી </string>
+    <string name="login_back">સ્વાગત છે!</string>
+    <string name="login_subtitle">હાજરી અને પગારની વિગતો જોવા માટે તમારા મોબાઇલ નંબરથી લોગિન કરો.</string>
+    <string name="hint_mobile">મોબાઇલ નંબર</string>
+    <string name="hint_password">પાસવર્ડ</string>
+    <string name="forgot_password">પાસવર્ડ ભૂલી ગયા છો?</string>
+    <string name="btn_login">લોગિન કરો</string>
+    <string name="error_invalid_mobile">માન્ય 10-અંકનો મોબાઇલ નંબર દાખલ કરો</string>
+    <string name="error_invalid_password">પાસવર્ડ ઓછામાં ઓછા 6 અક્ષરોનો હોવો જોઈએ</string>
+
+    <string name="nav_home">હોમ</string>
+    <string name="nav_attendance">હાજરી</string>
+    <string name="nav_leave">રજા</string>
+    <string name="nav_profile">પ્રોફાઇલ</string>
+
+    <string name="home_greeting">નમસ્તે, રાહુલ</string>
+    <string name="home_branch_shift">અમદાવાદ મુખ્ય શાખા • જનરલ શિફ્ટ</string>
+    <string name="today_shift">આજની શિફ્ટ</string>
+    <string name="shift_timing">09:30 AM - 06:30 PM</string>
+    <string name="status_not_punched">પંચ-ઇન બાકી છે</string>
+    <string name="status_punched_in">પંચ-ઇન થયેલ છે</string>
+    <string name="btn_punch_in">પંચ ઇન કરો</string>
+    <string name="btn_punch_out">પંચ આઉટ કરો</string>
+    <string name="working_hours_label">કામના કલાકો</string>
+    <string name="punch_in_time_label">પંચ ઇન</string>
+    <string name="punch_out_time_label">પંચ આઉટ</string>
+    <string name="monthly_overview">આ મહિનાની વિગત</string>
+    <string name="summary_present">હાજર</string>
+    <string name="summary_leaves">રજાઓ</string>
+    <string name="summary_late">લેટ માર્ક્સ</string>
+    <string name="quick_actions">ઝડપી સેવાઓ</string>
+    <string name="action_apply_leave">રજા અરજી</string>
+    <string name="action_regularise">હાજરી સુધારો</string>
+    <string name="action_payslip">પે-સ્લિપ</string>
+    <string name="action_holidays">સૂચનાઓ અને રજાઓ</string>
+
+    <!-- Attendance Screen -->
+    <string name="attendance_title">મારી હાજરી</string>
+    <string name="regularise_btn">હાજરી સુધારો</string>
+    <string name="att_present">હાજર</string>
+    <string name="att_absent">ગેરહાજર</string>
+    <string name="att_late">લેટ</string>
+    <string name="att_overtime">ઓવરટાઇમ</string>
+    <string name="att_half_day">હાફ ડે</string>
+    <string name="att_leave">રજા</string>
+    <string name="att_holiday">રજા / ઑફ</string>
+    <string name="selected_day_details">પસંદ કરેલ તારીખની વિગત</string>
+    <string name="label_shift_name">શિફ્ટ</string>
+    <string name="label_break_time">બ્રેક</string>
+    <string name="label_late_early">લેટ / વહેલા</string>
+    <string name="label_status">સ્થિતિ</string>
+
+    <string name="btn_update_language">ભાષા અપડેટ કરો</string>
+
+
+    <!-- Face Registration -->
+    <!-- Face Registration -->
+    <string name="face_reg_title">ફેસ રજીસ્ટ્રેશન</string>
+    <string name="face_reg_status_not_registered">રજીસ્ટર થયેલ નથી</string>
+    <string name="face_reg_err_permission">ફેસ રજીસ્ટ્રેશન માટે કેમેરાની પરવાનગી જરૂરી છે</string>
+    <string name="face_reg_success">ફેસ સફળતાપૂર્વક રજીસ્ટર થઈ ગયો છે!</string>
+    <string name="face_guide_static">નોંધ: કેમેરા સામે સીધું જુઓ, તમારું માથું થોડું ડાબી અને જમણી બાજુ ફેરવો, અને પછી આંખો પટપટાવો.</string>
+    <string name="face_reg_verified_title">ઓળખ ચકાસાઈ ગઈ છે</string>
+    <string name="face_reg_disclaimer">રજીસ્ટર કરીને તમે હાજરી માટે એન્ક્રિપ્ટેડ ફેસ ટેમ્પલેટ સ્ટોર કરવાની સંમતિ આપો છો. ગેલેરીમાં કોઈ ફોટો સેવ થશે નહીં.</string>
+</resources>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    tools:context=".fragment.LeavesFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- 1. Top Header Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/TextAppearance.HRMS.Heading"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="My Leaves"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/btnApplyLeaveHeader"
+                style="@style/Widget.HRMS.HeaderTextAction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+ Apply Leave" />
+        </LinearLayout>
+
+        <!-- 2. Leave Balances Section -->
+        <TextView
+            style="@style/TextAppearance.HRMS.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Available Leave Balance"
+             />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvLeaveBalances"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clipToPadding="false"
+            android:overScrollMode="never" />
+
+        <!-- 3. Status Filter Strip -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipLeaveAll"
+                    style="@style/Widget.HRMS.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:text="All"
+                    android:textColor="@color/brand_primary" />
+
+                <TextView
+                    android:id="@+id/chipLeavePending"
+                    style="@style/Widget.HRMS.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:text="Pending"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/chipLeaveApproved"
+                    style="@style/Widget.HRMS.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:text="Approved"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/chipLeaveRejected"
+                    style="@style/Widget.HRMS.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:text="Rejected"
+                    android:textColor="@color/text_secondary" />
+
+                <TextView
+                    android:id="@+id/chipLeaveCancelled"
+                    style="@style/Widget.HRMS.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cancelled"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- 4. Leave History Section -->
+        <TextView
+            style="@style/TextAppearance.HRMS.SectionTitle"
+            android:id="@+id/tvLeaveHistoryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Leave History (4)"
+
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvLeaveHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never" />
+
+
+        <LinearLayout
+            android:id="@+id/llLeaveEmptyState"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="32dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvEmptyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No Leave Records Found"
+                android:textColor="@color/text_primary"
+                android:fontFamily="@font/inter_medium"
+                android:textSize="16sp"
+                />
+
+            <TextView
+                android:id="@+id/tvEmptySubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:fontFamily="@font/inter_regular"
+                android:text="There are no leave requests under this status."
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

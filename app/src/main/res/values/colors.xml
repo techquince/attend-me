@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#241a18</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- BRAND COLORS -->
+    <color name="brand_primary">#1E40AF</color>
+    <color name="brand_primary_dark">#1E3A8A</color>
+    <color name="brand_primary_light">#DBEAFE</color>
+    <color name="brand_accent">#0EA5E9</color>
+
+    <!-- BACKGROUNDS & SURFACES -->
+    <color name="bg_screen">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_input">#F1F5F9</color>
+
+    <!-- TEXT COLORS -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- BORDERS & DIVIDERS -->
+    <color name="border_default">#CBD5E1</color>
+    <color name="border_focused">@color/brand_primary</color>
+
+    <!-- STATUS COLORS -->
+    <color name="status_success">#16A34A</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_warning">#D97706</color>
+    <color name="grey_disabled">#BDBDBD</color>
+
+
+    <!-- Attendance Status & Border Colors -->
+    <color name="status_present">#1A936F</color>
+    <color name="status_absent">#F05654</color>
+
+    <color name="status_half_day">#D97706</color>
+    <color name="status_paid_leave">#1E3A8A</color>
+    <color name="status_unpaid_leave">#7C3AED</color>
+    <color name="status_weekly_off">#6B7280</color>
+    <color name="status_public_holiday">#0284C7</color>
+    <color name="status_late_arrival">#B45309</color>
+    <color name="status_early_departure">#C2410C</color>
+    <color name="status_pending_reg">#9333EA</color>
+    <color name="status_holiday_working">#0D9488</color>
+    <color name="status_upcoming">#9CA3AF</color>
+
+    <!-- Calendar Selection & Card Border Colors -->
+    <color name="cal_selected_bg">#EFF6FF</color>
+    <color name="cal_selected_stroke">#1E3A8A</color>
+    <color name="card_default_stroke">#E5E7EB</color>
+
+    <!-- Leave Approval Status Colors -->
+    <color name="leave_pending">#D97706</color>
+    <color name="leave_approved">#047857</color>
+    <color name="leave_rejected">#DC2626</color>
+    <color name="leave_cancelled">#6B7280</color>
+
+</resources>

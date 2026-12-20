@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_continue">पुढे जा</string>
+    <string name="login_welcome">पुन्हा </string>
+    <string name="login_back">स्वागत आहे!</string>
+    <string name="login_subtitle">उपस्थिती आणि पगाराची माहिती पाहण्यासाठी मोबाईल नंबरने लॉगिन करा.</string>
+    <string name="hint_mobile">मोबाईल नंबर</string>
+    <string name="hint_password">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड विसरलात?</string>
+    <string name="btn_login">लॉगिन करा</string>
+    <string name="error_invalid_mobile">योग्य 10-अंकी मोबाईल नंबर टाका</string>
+    <string name="error_invalid_password">पासवर्ड किमान 6 अक्षरांचा असावा</string>
+
+
+    <string name="nav_home">होम</string>
+    <string name="nav_attendance">उपस्थिती</string>
+    <string name="nav_leave">रजा</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <string name="home_greeting">नमस्कार, राहुल</string>
+    <string name="home_branch_shift">अहमदाबाद मुख्यालय • जनरल शिफ्ट</string>
+    <string name="today_shift">आजची शिफ्ट</string>
+    <string name="shift_timing">09:30 AM - 06:30 PM</string>
+    <string name="status_not_punched">पंच-इन बाकी आहे</string>
+    <string name="status_punched_in">पंच-इन झाले आहे</string>
+    <string name="btn_punch_in">पंच इन करा</string>
+    <string name="btn_punch_out">पंच आउट करा</string>
+    <string name="working_hours_label">कामाचे तास</string>
+    <string name="punch_in_time_label">पंच इन</string>
+    <string name="punch_out_time_label">पंच आउट</string>
+    <string name="monthly_overview">या महिन्याचा गोषवारा</string>
+    <string name="summary_present">उपस्थित</string>
+    <string name="summary_leaves">रजा</string>
+    <string name="summary_late">लेट मार्क्स</string>
+    <string name="quick_actions">जलद सेवा</string>
+    <string name="action_apply_leave">रजा अर्ज</string>
+    <string name="action_regularise">उपस्थिती दुरुस्ती</string>
+    <string name="action_payslip">पे-स्लिप</string>
+    <string name="action_holidays">सूचना आणि सुट्ट्या</string>
+
+    <!-- Attendance Screen -->
+    <string name="attendance_title">माझी हजेरी</string>
+    <string name="regularise_btn">हजेरी दुरुस्ती</string>
+    <string name="att_present">हजर</string>
+    <string name="att_absent">गैरहजर</string>
+    <string name="att_late">उशीर</string>
+    <string name="att_overtime">ओव्हरटाइम</string>
+    <string name="att_half_day">अर्धा दिवस</string>
+    <string name="att_leave">रजा</string>
+    <string name="att_holiday">सुट्टी / ऑफ</string>
+    <string name="selected_day_details">निवडलेल्या तारखेचा तपशील</string>
+    <string name="label_shift_name">शिफ्ट</string>
+    <string name="label_break_time">ब्रेक</string>
+    <string name="label_late_early">उशीर / लवकर</string>
+    <string name="label_status">स्थिती</string>
+
+    <string name="btn_update_language">भाषा अपडेट करा</string>
+
+    <!-- Face Registration -->
+    <!-- Face Registration -->
+    <string name="face_reg_title">फेस नोंदणी</string>
+    <string name="face_reg_status_not_registered">नोंदणी झालेली नाही</string>
+    <string name="face_reg_err_permission">फेस नोंदणीसाठी कॅमेरा परवानगी आवश्यक आहे</string>
+    <string name="face_reg_success">फेस यशस्वीरित्या नोंदवला गेला आहे!</string>
+    <string name="face_guide_static">टीप: कॅमेऱ्याकडे सरळ पहा, तुमचे डोके थोडे डावीकडे आणि उजवीकडे वळवा, आणि नंतर डोळे मिचकावा.</string>
+    <string name="face_reg_verified_title">ओळख पटली आहे</string>
+    <string name="face_reg_disclaimer">नोंदणी करून तुम्ही हजेरीसाठी एन्क्रिप्टेड फेस टेम्पलेट साठवण्यास संमती देता. गॅलरीत कोणताही फोटो सेव्ह होणार नाही.</string>
+
+</resources>

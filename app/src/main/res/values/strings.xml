@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">Payroll Application</string>
+    <string name="btn_continue">Continue</string>
+    <string name="login_welcome">Welcome </string>
+    <string name="login_back">Back!</string>
+    <string name="login_subtitle">Sign in with your registered mobile number to access attendance &amp; payroll.</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="hint_password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_login">Login</string>
+    <string name="error_invalid_mobile">Enter a valid 10-digit mobile number</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_leave">Leaves</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="home_greeting">Hello, Rahul</string>
+    <string name="home_branch_shift">Ahmedabad HQ • General Shift</string>
+    <string name="today_shift">Today\'s Shift</string>
+    <string name="shift_timing">09:30 AM - 06:30 PM</string>
+    <string name="status_not_punched">Not Punched In</string>
+    <string name="status_punched_in">Punched In</string>
+    <string name="btn_punch_in">Punch In</string>
+    <string name="btn_punch_out">Punch Out</string>
+    <string name="working_hours_label">Working Hours</string>
+    <string name="punch_in_time_label">Punch In</string>
+    <string name="punch_out_time_label">Punch Out</string>
+    <string name="monthly_overview">This Month</string>
+    <string name="summary_present">Present</string>
+    <string name="summary_leaves">Leaves</string>
+    <string name="summary_late">Late Marks</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_apply_leave">Apply Leave</string>
+    <string name="action_regularise">Regularisation</string>
+    <string name="action_payslip">Payslips</string>
+    <string name="action_holidays">Announcements &amp; Holidays</string>
+
+    <!-- Attendance Screen -->
+    <string name="attendance_title">My Attendance</string>
+    <string name="regularise_btn">Regularise</string>
+    <string name="att_present">Present</string>
+    <string name="att_absent">Absent</string>
+    <string name="att_late">Late</string>
+    <string name="att_overtime">Overtime</string>
+    <string name="att_half_day">Half Day</string>
+    <string name="att_leave">Leave</string>
+    <string name="att_holiday">Holiday / Off</string>
+    <string name="selected_day_details">Selected Date Details</string>
+    <string name="label_shift_name">Shift</string>
+    <string name="label_break_time">Break</string>
+    <string name="label_late_early">Late / Early</string>
+    <string name="label_status">Status</string>
+
+
+    <string name="personal_details_documents">Personal Details</string>
+    <string name="edit">Edit</string>
+    <string name="work_reporting_info">Work &amp; Reporting Information</string>
+    <string name="employee_id_label">Employee ID</string>
+    <string name="designation_label">Designation</string>
+    <string name="department_label">Department</string>
+    <string name="branch_label">Branch</string>
+    <string name="date_of_joining_label">Date of Joining</string>
+    <string name="reporting_manager_label">Reporting Manager</string>
+    <string name="employment_status_label">Employment Status</string>
+    <string name="contact_emergency_details">Contact &amp; Emergency Details</string>
+    <string name="mobile_number_label">Mobile Number</string>
+    <string name="email_address_label">Email Address</string>
+    <string name="emergency_contact_label">Emergency Contact</string>
+    <string name="residential_address_label">Residential Address</string>
+    <string name="documents_kyc_title">Documents &amp; KYC</string>
+    <string name="sensitive_info_notice">Sensitive identity numbers are masked and access-restricted as per company policy.</string>
+    <string name="edit_emergency_address">Edit Emergency &amp; Address</string>
+    <string name="emergency_contact_name">Emergency Contact Name</string>
+    <string name="emergency_contact_phone">Emergency Contact Number</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="error_invalid_emergency_name">Enter a valid emergency contact name</string>
+    <string name="error_invalid_emergency_phone">Enter a valid 10-digit mobile number</string>
+    <string name="error_empty_address">Residential address cannot be empty</string>
+    <string name="profile_updated_msg">Profile details updated</string>
+
+    <string name="shift_roster_title">Shift &amp; Roster Schedule</string>
+    <string name="current_shift_label">Current Active Shift</string>
+    <string name="shift_timing_label">Shift Timing</string>
+    <string name="break_timing_label">Break Timings</string>
+    <string name="weekly_off_label">Weekly Off</string>
+    <string name="branch_assignment_label">Assigned Branch</string>
+    <string name="upcoming_roster_title">Upcoming Roster Schedule</string>
+    <string name="shift_change_notice_title">Upcoming Shift Change</string>
+
+
+    <!-- Face Registration -->
+    <!-- Face Registration -->
+    <string name="face_reg_title">Face Registration</string>
+    <string name="face_reg_status_not_registered">Not Registered</string>
+    <string name="face_reg_err_permission">Camera permission is required for face registration</string>
+    <string name="face_reg_success">Face registered successfully!</string>
+    <string name="face_guide_static">Note: Look straight at the camera, slightly turn your head left &amp; right, then blink your eyes.</string>
+    <string name="face_reg_verified_title">Identity Verified</string>
+    <string name="face_reg_disclaimer">By registering, you consent to encrypted facial template storage for attendance. No raw photos are saved in gallery.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="btn_update_language">Update Language</string>
+
+</resources>

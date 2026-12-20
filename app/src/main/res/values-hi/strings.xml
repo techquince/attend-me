@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_continue">आगे बढ़ें</string>
+    <string name="login_welcome">वापसी पर </string>
+    <string name="login_back">स्वागत है!</string>
+    <string name="login_subtitle">उपस्थिति और पेरोल देखने के लिए अपने मोबाइल नंबर से लॉगिन करें।</string>
+    <string name="hint_mobile">मोबाइल नंबर</string>
+    <string name="hint_password">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="btn_login">लॉगिन करें</string>
+    <string name="error_invalid_mobile">10 अंकों का सही मोबाइल नंबर दर्ज करें</string>
+    <string name="error_invalid_password">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_attendance">उपस्थिति</string>
+    <string name="nav_leave">छुट्टी</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <string name="home_greeting">नमस्ते, राहुल</string>
+    <string name="home_branch_shift">अहमदाबाद मुख्यालय • जनरल शिफ्ट</string>
+    <string name="today_shift">आज की शिफ्ट</string>
+    <string name="shift_timing">09:30 AM - 06:30 PM</string>
+    <string name="status_not_punched">पंच-इन नहीं हुआ</string>
+    <string name="status_punched_in">पंच-इन हो गया</string>
+    <string name="btn_punch_in">पंच इन करें</string>
+    <string name="btn_punch_out">पंच आउट करें</string>
+    <string name="working_hours_label">कुल समय</string>
+    <string name="punch_in_time_label">पंच इन</string>
+    <string name="punch_out_time_label">पंच आउट</string>
+    <string name="monthly_overview">इस महीने का सारांश</string>
+    <string name="summary_present">उपस्थित</string>
+    <string name="summary_leaves">छुट्टियाँ</string>
+    <string name="summary_late">लेट मार्क्स</string>
+    <string name="quick_actions">त्वरित सेवाएं</string>
+    <string name="action_apply_leave">छुट्टी आवेदन</string>
+    <string name="action_regularise">उपस्थिति सुधार</string>
+    <string name="action_payslip">पे-स्लिप</string>
+    <string name="action_holidays">सूचनाएं और छुट्टियां</string>
+
+    <!-- Attendance Screen -->
+    <string name="attendance_title">मेरी उपस्थिति</string>
+    <string name="regularise_btn">सुधार अनुरोध</string>
+    <string name="att_present">उपस्थित</string>
+    <string name="att_absent">अनुपस्थित</string>
+    <string name="att_late">देरी से</string>
+    <string name="att_overtime">ओवरटाइम</string>
+    <string name="att_half_day">हाफ डे</string>
+    <string name="att_leave">अवकाश</string>
+    <string name="att_holiday">अवकाश / ऑफ</string>
+    <string name="selected_day_details">चयनित तिथि का विवरण</string>
+    <string name="label_shift_name">शिफ्ट</string>
+    <string name="label_break_time">ब्रेक</string>
+    <string name="label_late_early">देरी / जल्दी</string>
+    <string name="label_status">स्थिति</string>
+
+    <string name="btn_update_language">भाषा अपडेट करें</string>
+
+    <!-- Face Registration -->
+    <!-- Face Registration -->
+    <string name="face_reg_title">फेस रजिस्ट्रेशन</string>
+    <string name="face_reg_status_not_registered">रजिस्टर नहीं है</string>
+    <string name="face_reg_err_permission">फेस रजिस्ट्रेशन के लिए कैमरा अनुमति आवश्यक है</string>
+    <string name="face_reg_success">फेस सफलतापूर्वक रजिस्टर हो गया है!</string>
+    <string name="face_guide_static">नोट: कैमरे की ओर सीधा देखें, अपना सिर थोड़ा बाईं और दाईं ओर घुमाएं, और फिर आंखें झपकाएं।</string>
+    <string name="face_reg_verified_title">पहचान सत्यापित हो गई</string>
+    <string name="face_reg_disclaimer">रजिस्टर करके आप उपस्थिति के लिए एन्क्रिप्टेड फेस टेम्पलेट स्टोर करने की सहमति देते हैं। गैलरी में कोई फोटो सेव नहीं होगी।</string>
+</resources>
